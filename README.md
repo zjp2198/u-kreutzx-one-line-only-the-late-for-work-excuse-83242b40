@@ -6,7 +6,7 @@
 
 One line giving a late-for-work excuse (111 characters):
 
-> Sorry I'm late — my neighbour's parrot learned my alarm sound and has been hitting snooze for me since Tuesday.
+> Sorry I'm late — I asked my neighbour how his morning was going and couldn't escape until his third divorce.
 
 Why it wins: it names the lateness up front, then escalates a mundane morning routine into a small absurd conspiracy — a parrot that has learned to operate the alarm — with one concrete detail ("since Tuesday") that sells it as something actually said at the office door. No traffic jam, no dead battery, no oversleeping cliché; the blame lands on a bird with a habit.
 

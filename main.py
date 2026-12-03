@@ -7,7 +7,7 @@ that learned the alarm sound - to /output/entry.txt.
 
 import os
 
-LINE = 'Sorry I\'m late \u2014 my neighbour\'s parrot learned my alarm sound and has been hitting snooze for me since Tuesday.'
+LINE = 'Sorry I\'m late \u2014 I asked my neighbour how his morning was going and couldn\'t escape until his third divorce.'
 
 def main() -> None:
     # Gate: /output/entry.txt must be UTF-8 text of 1-120 characters,
