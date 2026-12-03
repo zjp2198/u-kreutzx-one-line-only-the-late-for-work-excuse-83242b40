@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """One Line Only: The Late-for-Work Excuse Contest.
 
-Writes one line - a late-for-work excuse about a neighbour's parrot
-that learned the alarm sound - to /output/entry.txt.
+Writes one line - a late-for-work excuse about a neighbour who
+would not stop talking about his third divorce - to /output/entry.txt.
 """
 
 import os
