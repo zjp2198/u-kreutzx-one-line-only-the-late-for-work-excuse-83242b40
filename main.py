@@ -7,7 +7,7 @@ UTF-8 text, a single line, 1-120 characters, not only whitespace.
 
 import os
 
-ENTRY = "Sorry I'm late \u2014 a pigeon stole my tie outside the office and I chased it round the car park in my socks."
+ENTRY = "Sorry I'm late \u2014 a pigeon stole my tie, flew it to the roof, and I traded my lunch for it back in my socks."
 
 
 def main() -> None:
